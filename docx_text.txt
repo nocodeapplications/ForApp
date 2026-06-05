@@ -1,0 +1,104 @@
+Please 
+print it, review it regularly, and follow it as closely as you can
+.
+These principles apply to 
+every type of trader
+—whether you scalp for one minute, day trade, swing trade, or invest long term.
+The only difference is the 
+parameters you adjust
+, not the principles you follow.
+THE 5
+STEP EXECUTION CYCLE 
+Step 1: Shortlist Your Assets
+Limit your watchlist to 
+no more than 10 high
+quality companies
+. 
+How to evaluate:
+ 
+Ask yourself: 
+“Will this company still exist and thrive 10 years from now without reasonable doubt?”
+ If the answer is a confident 
+yes
+, it belongs on your list.
+For short
+term traders:
+ Your horizon is shorter, but the principle is the same. Ask: 
+“Can this company survive the next day, week, or month?”
+ If yes, it’s acceptable for trading. You are still following the principle.
+ETF Option:
+ If you prefer diversified baskets, consider broad ETFs like 
+SPY, DIA, IWM, SOXX
+.
+Important:
+ Choosing ETFs does 
+not
+ eliminate risk. Money blocked in a losing position is still money not working for you. Follow the same principles—just adjust parameters. Example: If you use a 
+200 SMA
+ for long
+term charts, use 
+200 seconds
+ for intraday trading.
+Step 2: Map Your Entry & Exit Points (Technical Analysis)
+Before risking capital, define:
+Your 
+buy zone
+Your 
+profit target
+Your 
+holding duration
+ (minutes, days, or weeks)
+Your 
+maximum acceptable loss
+Use core tools such as:
+50
+day SMA or 50-minute SMA or 50-second SMA
+Support and Resistance levels
+Reminder:
+ Indicators are 
+decision tools
+, not prediction tools. No indicator or combination is 100% accurate.
+Step 3: Answer the Critical Risk Question (Pre
+Trade Mental Check)
+Before clicking “Buy,” ask:
+“What is my plan if I am wrong and the stock drops immediately after I enter?”
+Define your 
+stop
+loss
+ or exit strategy 
+before
+ entering the trade. Choose a method that aligns with your 
+risk tolerance
+ and 
+peace of mind
+.  If you are a long
+term investor, your stop
+loss can effectively be 100% because you may choose not to sell during drawdowns. But for practice and risk awareness, always set at least a 
+mental stop
+loss
+ so you know the point at which you would reconsider your position.  
+Step 4: Execute the Trade & Set Protection
+After entering the trade:
+Immediately set your 
+stop
+loss
+Protect your capital from unexpected moves
+Stop
+loss management is an 
+art
+. There is no single correct method—you will refine your approach over time.
+Step 5: Manage the Live Position (Active Monitoring)
+Once in the trade:
+Raise your stop
+ as the stock moves in your favor
+Book profits
+ systematically
+Accept your predefined loss
+ without hesitation
+Re
+enter
+ if the setup becomes attractive again
+The Golden Rule:
+Repeat the cycle consistently.
+ 
+Never skip Step 1.

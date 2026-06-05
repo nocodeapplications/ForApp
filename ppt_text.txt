@@ -1,0 +1,496 @@
+--- ppt/slides/slide1.xml
+STOCK OPTIONS MADE SIMPLE
+Understanding Calls & Puts Through Home Buying
+A Visual Guide to Options Trading
+--- ppt/slides/slide2.xml
+Why Learn Options?
+Control Risk
+Protect your investments from market downturns
+Use Less Capital
+Control assets with a fraction of the cost
+Flexible Strategy
+Used by investors, traders, and companies alike
+You Only Need 4 Actions
+Buy Call
+Buy Put
+Sell Call
+Sell Put
+--- ppt/slides/slide3.xml
+The Home Buying
+Analogy
+Everything in options can be explained with houses
+Locking in a house price
+Buying home price insurance
+Renting out your house
+Agreeing to buy if price drops
+--- ppt/slides/slide4.xml
+CALL OPTIONS
+Buying a Call = Locking In a House Price
+You pay a small fee today to lock in the right to buy a house later at a fixed price.
+$300,000  Locked-In Price
+$5,000
+fee
+Key Insight
+You're not buying the house — you're buying the
+right
+to buy it later at today's price.
+Every time you buy, someone else is selling — that’s how the market works. So when you buy a call, it only happens because someone else is selling that call. Keep this in mind
+.
+--- ppt/slides/slide5.xml
+CALL OPTIONS
+Buying a Call: What Can Happen
+House Price Rises
+You buy at the cheaper locked-in price
+Profit = Market Price - Locked Price - Fee
+PROFIT
+House Price Falls
+You walk away
+Loss = Only the fee you paid
+LIMITED LOSS
+Your risk is limited to the fee. Your upside is unlimited.
+--- ppt/slides/slide6.xml
+CALL OPTIONS
+Stock Example: Buying a Call
+$150
+Apple Stock Price
+$150
+Call Strike Price
+$5
+Premium Paid
+Apple goes to $170
+You profit $15 per share
+($170 - $150 - $5 premium)
+Apple stays below $150
+You lose only $5 per share
+(the premium you paid)
+--- ppt/slides/slide7.xml
+PUT OPTIONS
+Buying a Put = Home Price Insurance
+You pay a fee to guarantee you can sell your house at a fixed price.
+Protected  |  Home Value Insured
+Key Insight
+A put option is literally insurance. You're protecting yourself from a price drop — just like home insurance.
+Every time you buy, someone else is selling — that’s how the market works. So when you buy a put, it only happens because someone else is selling that put. Keep this in mind
+.
+--- ppt/slides/slide8.xml
+PUT OPTIONS
+Buying a Put: What Can Happen
+House Price Drops
+You sell at the higher guaranteed price
+Your insurance pays off!
+PROTECTED
+House Price Rises
+You don't use the insurance
+Loss = Only the premium fee
+SMALL COST
+Buying a put protects you from bad outcomes. Just like home insurance.
+--- ppt/slides/slide9.xml
+PUT OPTIONS
+Stock Example: Buying a Put
+$200
+Tesla Stock Price
+$200
+Put Strike Price
+$5
+Premium Paid
+Tesla drops to $160
+You're protected — sell at $200
+Save $35 per share ($40 - $5)
+Tesla stays above $200
+You lose only $5 per share
+(the premium you paid)
+--- ppt/slides/slide10.xml
+SELLING OPTIONS
+Selling a Call = Renting Out Your House
+You collect a fee.
+Collect Rent
+Key Insight
+You're like a landlord collecting rent
+Selling a Put is not exactly like renting a home
+, keep this in mind.
+--- ppt/slides/slide11.xml
+SELLING OPTIONS
+Selling a Call: What Can Happen
+Price Stays Below Strike
+Nobody wants to buy at the strike price
+You keep the entire premium!
+KEEP FEE
+Price Rises Above Strike
+You must sell at the lower strike price
+You miss out on the upside
+LOSE UPSIDE
+Selling calls limits your upside. That's the trade-off for collecting the premium.
+--- ppt/slides/slide12.xml
+SELLING OPTIONS
+Selling a Put = Agreeing to Buy if Price Drops
+You collect a fee, but you must buy the house if the price falls.
+Handshake Deal  |  "I'll Buy It"
+Key Insight
+You get paid for taking the risk of buying something at a higher price if the market drops. It's a bullish bet.
+--- ppt/slides/slide13.xml
+SELLING OPTIONS
+Selling a Put: What Can Happen
+Price Stays Above Strike
+Nobody needs you to buy
+You keep the entire premium!
+KEEP FEE
+Price Falls Below Strike
+You must buy at the higher strike price
+Forced purchase at above-market price
+FORCED BUY
+Selling puts is a bullish strategy — you get paid to agree to buy something you already want.
+--- ppt/slides/slide14.xml
+SUMMARY
+The 4 Options in One Simple Table
+Action
+Home Analogy
+Market View
+Risk
+Buy Call
+Lock in house price
+Bullish
+Limited
+Buy Put
+Home insurance
+Bearish
+Limited
+Sell Call
+Rent with cap
+Neutral / Bearish
+Unlimited, sky is the limit
+Sell Put
+Agree to buy house
+Neutral / Bullish
+High, price can go to zero
+This table is the entire options world in one slide.
+--- ppt/slides/slide15.xml
+PRACTICE ROUND
+What Would You Do?
+Scenario A
+You own 500 shares of Amazon at $180. Earnings report in 2 weeks. You're worried about a drop.
+Which option protects you?
+BUY A PUT
+Scenario B
+You want to buy Netflix at $450 but think it might dip next month. You'd love to get paid while you wait.
+Which option earns you income?
+SELL A PUT
+Think about which of the four basic options fits each situation before revealing the answer.
+--- ppt/slides/slide16.xml
+PRACTICE ROUND
+Calculate Your Profit or Loss
+$50
+Stock Price
+$55
+Call Strike Price
+$3
+Premium Paid
+Stock rises to $65
+Profit = $65 - $55 - $3 = $7/share
+Return on investment: 233%
+Stock drops to $48
+Option expires worthless
+Loss = $3/share (the premium)
+--- ppt/slides/slide17.xml
+How Options
+Are Priced
+The forces that move option prices up and down
+Delta — How fast the price moves
+Theta — Time decay eating your premium
+Implied Volatility — Market’s fear gauge
+Intrinsic vs. Extrinsic value
+--- ppt/slides/slide18.xml
+THE GREEKS
+Delta: How Fast Your Option Moves
+Delta measures how much an option’s price changes when the stock moves $1. Think of it as the speedometer.
+Delta Range: 0 to 1.0
+0.50
+delta
+Key Insight
+A call with 0.50 delta gains $0.50 for every $1 the stock rises. Like a house that gains $50K for every $100K the neighborhood improves.
+--- ppt/slides/slide19.xml
+THE GREEKS
+Theta: Time Decay
+Every day that passes, your option loses a little value. Theta measures how much. Think of it as a melting ice cube.
+Theta: -$0.05/day
+30
+days
+Key Insight
+Time decay accelerates as expiration approaches. An option worth $3 with 30 days left might lose $0.05/day now, but $0.15/day in the last week.
+--- ppt/slides/slide20.xml
+THE GREEKS
+Implied Volatility: The Fear Factor
+Implied volatility (IV) reflects how much the market expects a stock to move. High IV means expensive options.
+IV: 20% vs. 60%
+IV
+crush
+Key Insight
+Before earnings, IV spikes — like home prices during a bidding war. After the event, IV drops sharply. Buying options before earnings means paying inflated prices.
+--- ppt/slides/slide21.xml
+PRACTICE ROUND
+Greeks in Action
+Scenario A
+You buy a call with 45 days to expiration. Delta = 0.60, Theta = -$0.04.
+Stock moves $2 up. What’s your net gain?
++$1.16
+Scenario B
+You buy a call 3 days before expiration. Delta = 0.80, Theta = -$0.20.
+Stock moves $2 up. What’s your net gain?
++$1.40
+Near-expiration options gain more per dollar move, but lose value much faster each day.
+--- ppt/slides/slide22.xml
+Income
+Strategies
+Getting paid to own stocks you already like
+Covered Calls — Rent out your stock
+Cash-Secured Puts — Get paid to wait
+The Wheel — Repeat the cycle for income
+Credit Spreads — Defined-risk income
+--- ppt/slides/slide23.xml
+INCOME STRATEGIES
+Covered Calls = Renting Your Stock
+You own 100 shares of a stock and sell a call option against them. You collect the premium as income.
+Stock: $100 | Sell $110 Call
+$3.00
+income
+Key Insight
+You keep the $3 premium no matter what. If the stock stays below $110, you keep your shares too. If it rises above $110, you sell at $110 — a capped but profitable exit.
+--- ppt/slides/slide24.xml
+INCOME STRATEGIES
+Cash-Secured Puts = Getting Paid to Wait for a Deal
+You want to buy a stock at a lower price. You sell a put at your target price and get paid to wait.
+Stock: $100 | Sell $90 Put
+$2.50
+income
+Key Insight
+You collect $2.50 now. If the stock drops to $90, you buy at the price you wanted anyway. If it stays above $90, you simply keep the cash. Like getting paid to bid on a house.
+--- ppt/slides/slide25.xml
+The Wheel
+Strategy
+A repeatable income cycle using covered calls and cash-secured puts
+Step 1: Sell a cash-secured put on a stock you want
+Step 2: If assigned, you now own the shares
+Step 3: Sell covered calls against your shares
+Step 4: If called away, start over at Step 1
+--- ppt/slides/slide26.xml
+PRACTICE ROUND
+Income Strategy: Which One Fits?
+Scenario A
+You own 200 shares of Microsoft at $400. You think it’ll stay flat for a few months. You want extra income.
+What strategy generates income?
+COVERED CALL
+Scenario B
+You’ve been watching Nvidia at $120. You’d love to buy at $110. You want to get paid while waiting for a dip.
+What strategy gets you paid to wait?
+SELL A PUT
+Income strategies work best when you have a neutral to slightly bullish outlook on the stock.
+--- ppt/slides/slide27.xml
+Spread
+Strategies
+Combining two options to control risk and reduce cost
+Bull Call Spread — Bullish with a safety net
+Bear Put Spread — Bearish with capped cost
+Credit Spreads — Collect premium with defined risk
+Debit Spreads — Pay less for directional bets
+--- ppt/slides/slide28.xml
+SPREAD STRATEGIES
+Bull Call Spread
+What You Do
+Buy a call at $100 strike. Simultaneously sell a call at $110 strike. Same expiration date.
+Net Cost: $4 ($7 paid - $3 received)
+MAX GAIN: $6
+How It Works
+Your profit is capped at the spread width minus your cost. Max loss is limited to what you paid.
+Profit = $110 - $100 - $4 = $6
+MAX LOSS: $4
+Like locking in a house price with a cap on how much you can gain from appreciation.
+--- ppt/slides/slide29.xml
+SPREAD STRATEGIES
+Bear Put Spread
+What You Do
+Buy a put at $100 strike. Simultaneously sell a put at $90 strike. Same expiration date.
+Net Cost: $3.50 ($6 paid - $2.50 received)
+MAX GAIN: $6.50
+How It Works
+You profit as the stock falls between your two strikes. Max loss is your net premium paid.
+Profit = $100 - $90 - $3.50 = $6.50
+MAX LOSS: $3.50
+Like buying home insurance with a deductible — you’re protected, but only down to a certain floor.
+--- ppt/slides/slide30.xml
+SPREAD STRATEGIES
+Credit Spreads: Getting Paid Up Front
+Instead of paying for a spread, you receive a net credit. You profit if the stock stays away from your strikes.
+Credit Received: $2.00
+$2
+credit
+Key Insight
+In a bull put credit spread, you sell a higher put and buy a lower put. You collect the difference. Time decay works in your favor — like collecting rent on a property you hope nobody moves into.
+--- ppt/slides/slide31.xml
+PRACTICE ROUND
+Build a Spread: Calculate the Payoff
+$100
+Buy Call Strike
+$115
+Sell Call Strike
+$5
+Net Debit Paid
+Stock rises to $120
+Max profit = $115 - $100 - $5 = $10
+Return: 200% on risk
+Stock stays at $95
+Both calls expire worthless
+Loss = $5 (net debit paid)
+--- ppt/slides/slide32.xml
+Advanced
+Combinations
+Multi-leg strategies for volatile markets and range-bound stocks
+Straddles — Bet on a big move, any direction
+Strangles — Same idea, lower cost
+Iron Condors — Profit from a range
+Iron Butterflies — Precision income
+--- ppt/slides/slide33.xml
+ADVANCED STRATEGIES
+Straddles: Betting on Volatility
+Buy a call AND a put at the same strike price and expiration. You profit if the stock makes a big move in either direction.
+Buy $100 Call + Buy $100 Put
+$8
+total cost
+Key Insight
+You need the stock to move more than $8 (your total cost) in either direction to profit. Like paying for two types of home insurance — one for fire, one for flood.
+--- ppt/slides/slide34.xml
+ADVANCED STRATEGIES
+Strangles: The Budget Volatility Bet
+Buy a call above the current price AND a put below it. Cheaper than a straddle, but needs a bigger move to profit.
+Buy $105 Call + Buy $95 Put
+$5
+total cost
+Key Insight
+A strangle costs less than a straddle because both options start out-of-the-money. But the stock needs to move further before you profit. Like cheaper insurance with a higher deductible.
+--- ppt/slides/slide35.xml
+ADVANCED STRATEGIES
+Iron Condors: Range-Bound Profits
+The Setup
+Sell a call spread above the stock price. Sell a put spread below the stock price. Collect net credit.
+4 legs, 1 trade, defined risk
+COLLECT $3
+The Outcome
+Stock stays between your short strikes? You keep the full credit. It breaks out? Loss is capped.
+Max loss = spread width - credit
+MAX LOSS: $7
+Like renting two properties — you collect rent from both, but if a tenant causes damage, your loss is limited.
+--- ppt/slides/slide36.xml
+STRATEGY GUIDE
+When to Use Each Strategy
+Strategy
+Best When
+Risk Level
+House Analogy
+Covered Call
+Flat to slightly bullish
+Low
+Renting your house
+Cash-Secured Put
+Want to buy at lower price
+Moderate
+Bidding with deposit
+Bull Call Spread
+Moderately bullish
+Limited
+Capped appreciation deal
+Iron Condor
+Range-bound, high IV
+Defined
+Double rental income
+Straddle
+Big move expected
+High premium
+Dual insurance policy
+Match the strategy to your market outlook and risk tolerance.
+--- ppt/slides/slide37.xml
+PRACTICE ROUND
+Advanced Strategy: Match the Setup
+Scenario A
+Earnings report tomorrow. You expect a massive move but don’t know which direction. IV is moderate.
+Which strategy profits from a big move?
+STRADDLE
+Scenario B
+A stock has been trading between $95-$105 for months. IV is elevated. You think it’ll keep chopping.
+Which strategy profits from the range?
+IRON CONDOR
+Advanced strategies combine the same four basic building blocks you already know.
+--- ppt/slides/slide38.xml
+Real-World
+Applications
+How professional investors use options every day
+Portfolio hedging with protective puts
+Generating monthly income with covered calls
+Playing earnings with straddles and strangles
+Managing risk with collar strategies
+--- ppt/slides/slide39.xml
+REAL-WORLD EXAMPLE
+Earnings Play: Tesla Straddle
+$250
+Tesla Stock Price
+$250
+Straddle Strike
+$18
+Total Premium
+Tesla jumps to $280
+Call worth $30, put worthless
+Profit = $30 - $18 = $12/share
+Tesla drops to $225
+Put worth $25, call worthless
+Profit = $25 - $18 = $7/share
+--- ppt/slides/slide40.xml
+VISUAL REFERENCE
+Payoff Diagrams at a Glance
+Every option strategy has a payoff curve. The X-axis shows stock price at expiration; the Y-axis shows your profit or loss.
+Profit Above  |  Loss Below
+Break-
+even
+Key Insight
+Calls profit when stock rises; puts profit when it falls. The premium you pay or collect shifts the breakeven point along the X-axis.
+--- ppt/slides/slide41.xml
+Quick-Reference Glossary
+Term
+Definition
+Term
+Definition
+Call
+Right to buy at a set price
+Put
+Right to sell at a set price
+Strike Price
+The locked-in buy/sell price
+Premium
+The fee you pay or collect
+Delta
+Price sensitivity to stock moves
+Theta
+Time decay per day
+IV
+Expected future volatility
+Breakeven
+Price where profit = loss = $0
+Covered Call
+Sell calls on stock you own
+Cash-Secured Put
+Sell puts with cash to cover
+The Wheel
+Puts → shares → calls, repeat
+Spread
+Buying + selling options together
+Bull Call Spread
+Buy lower call, sell higher call
+Bear Put Spread
+Buy higher put, sell lower put
+Straddle
+Bet on big move either way
+Strangle
+Like straddle, different strikes
+Iron Condor
+4-leg range-bound strategy
+Assignment
+Obligation to buy/sell is triggered
+--- ppt/slides/slide42.xml
+Questions?
+Let's walk through a few examples together.
